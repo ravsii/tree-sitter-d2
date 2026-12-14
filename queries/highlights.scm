@@ -93,6 +93,8 @@
     "constraint"
     "d2-config"
     "d2-legend"
+    "dagre-edgesep"
+    "dagre-nodesep"
     "direction"
     "double-border"
     "elk-algorithm"
