@@ -60,6 +60,8 @@
   (#any-of? @function.builtin
     "3d"
     "animated"
+    "animate-interval"
+    "animate-duration"
     "bold"
     "border-radius"
     "class"
