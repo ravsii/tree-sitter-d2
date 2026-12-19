@@ -86,6 +86,7 @@
     "animate-duration"
     "animate-interval"
     "animated"
+    "annotation"
     "bold"
     "border-radius"
     "class"
