@@ -16,8 +16,6 @@ permissions:
 jobs:
   release:
     uses: tree-sitter/workflows/.github/workflows/release.yml@main
-    with:
-      attestations: true
   publish-npm:
     uses: tree-sitter/workflows/.github/workflows/package-npm.yml@main
     secrets:
