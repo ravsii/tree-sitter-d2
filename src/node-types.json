@@ -388,7 +388,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "argument_name",
@@ -400,6 +400,11 @@
         }
       ]
     }
+  },
+  {
+    "type": "returns",
+    "named": true,
+    "fields": {}
   },
   {
     "type": "source_file",

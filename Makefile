@@ -1,29 +1,29 @@
 
 generate:
-	npx tree-sitter generate
+	tree-sitter generate
 
 highlight: generate
 	clear
-	npx tree-sitter highlight ./test/showcase.d2
+	tree-sitter highlight ./test/showcase.d2
 
 parse: generate
 	clear
-	npx tree-sitter parse test.d2
+	tree-sitter parse test.d2
 
 playground:
-	npx tree-sitter build --wasm && npx tree-sitter playground
+	tree-sitter build --wasm && npx tree-sitter playground
 
 dparse: generate
 	clear
-	npx tree-sitter parse test.d2 -d
+	tree-sitter parse test.d2 -d
 
 Dparse: generate
 	clear
-	npx tree-sitter parse test.d2 -D
+	tree-sitter parse test.d2 -D
 
 test: generate
 	clear
-	npx tree-sitter test
+	tree-sitter test
 
 # The `watch-*` commands utilize an excellent tool called `watchexec`, a
 # hot-reload CLI tool. It allows you to re-execute tests or highlights
