@@ -17,9 +17,6 @@
     - [Other editors](#other-editors)
   - [Showcase](#showcase)
   - [Contribution](#contribution)
-  - [Comparison](#comparison)
-    - [Better consistency overall](#better-consistency-overall)
-    - [Better handling of foreign languages](#better-handling-of-foreign-languages)
 <!--toc:end-->
 
 ## Description
@@ -32,7 +29,7 @@ The goal is to provide a better experience for existing keywords, code blocks
 injections, folds, etc.
 
 - **Better parsing of modern structures** - The latest supported version of d2
-  is **v0.7.0**.
+  is **v0.11.0**.
 - **Built with [nvim-treesitter] in mind** - We respect and follow its
   [highlight] groups.
 - **Keywords** - _All_ keywords from the documentation are treated as such.
@@ -139,26 +136,6 @@ name = "d2"
 └── locals.scm
 ```
 
-> [!WARNING]  
-> We found out that Helix is using `tree-sitter v0.22.x` which makes it
-> incompatible with this grammar, as it was built using `tree-sitter v0.25.x`.
->
-> If the highlighting doesn't work **AND** `:log-open` has this error:
->
-> ```text
-> Incompatible language version 15. Expected minimum 13, maximum 14
-> ```
->
-> then try using these options
->
-> ```bash
-> [[grammar]]
-> source = { git = "https://github.com/ravsii/tree-sitter-d2", rev = "main-helix" }
-> name = "d2"
-> ```
->
-> For more info see: <https://github.com/ravsii/tree-sitter-d2/issues/102>
-
 ### Other editors
 
 If you're using some other editor that uses tree-sitter, please open an issue.
@@ -181,37 +158,3 @@ _Props to Neovim's Tokyo Night theme for supporting pretty much every
 ## Contribution
 
 See [CONTRIBUTION.md](/CONTRIBUTING.md)
-
-## Comparison
-
-> [!NOTE]
-> This section is left "as is" from the very early development. It's outdated
-> and not maintained, but it should give you a good perspective on the differences
-> between these two grammars.
-
-Actually, there's another [tree-sitter-d2] by pleshevskiy. My project's initial
-goal was to fix issues his grammar had, but later I realized that his grammar
-is not maintained and lacks many features `d2` has added since then.
-
-Here's a list of comparisons as of `v0.2` version of this project, both using
-`Tokyonight Storm` theme.
-
-Please note that:
-
-- On the left is our project using Neovim, on the right is pleshevskiy's
-grammar using [Helix] (I was unable to install pleshevskiy's grammar in Neovim)
-- Some examples are my random homework, thus being in Russian, please don't try
-to make sense of them. Thanks! :D
-
-[Helix]: https://helix-editor.com/
-[tree-sitter-d2]: https://github.com/pleshevskiy/tree-sitter-d2
-
-### Better consistency overall
-
-![cmp1](./pics/cmp1.png)
-![cmp2](./pics/cmp2.png)
-
-### Better handling of foreign languages
-
-![cmpru1](./pics/cmp_ru1.png)
-![cmpru2](./pics/cmp_ru2.png)
